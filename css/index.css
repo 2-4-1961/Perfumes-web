@@ -1,0 +1,29 @@
+body{
+    background-color:rosybrown;
+    color: rgb(224, 217, 231);
+}
+.hj{
+    color: aliceblue;
+    width: 100%;
+    text-align: center;
+}
+#hj{
+    width:100%;
+    height:75vh;
+}
+.nav{
+    display: inline-flex;
+}
+.perfumes h1{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    box-shadow: 2px 2px 2px 2px  rgb(230, 216, 216);
+    font-size: 35px;
+    color: black;
+}
+.nav li{
+    display: inline-flex;
+    margin: 7px;
+    padding: 10px ;
+}
